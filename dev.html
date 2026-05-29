@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Desenvolvedor Full-Stack em formação.">
+    <title>M.H.F | Desenvolvedor Full-Stack</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons RemixIcon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navegação -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-wrapper" style="display: flex; align-items: center; gap: 10px;">
+                <a href="#" class="logo">M.H.F</a>
+                <div class="flags-column" style="display: flex; flex-direction: column; gap: 3px;">
+                    <img src="https://flagcdn.com/w20/br.png" alt="PT-BR" data-lang="pt" style="cursor: pointer; width: 16px; height: 11px; border-radius: 2px;" onclick="setLanguage('pt')">
+                    <img src="https://flagcdn.com/w20/us.png" alt="EN" data-lang="en" style="cursor: pointer; width: 16px; height: 11px; border-radius: 2px;" onclick="setLanguage('en')">
+                    <img src="https://flagcdn.com/w20/es.png" alt="ES" data-lang="es" style="cursor: pointer; width: 16px; height: 11px; border-radius: 2px;" onclick="setLanguage('es')">
+                </div>
+            </div>
+            <div class="nav-links">
+                <ul class="nav-menu">
+                    <li><a class="nav-item-link active" onclick="goToSlide(0)" data-i18n="navDev">Desenvolvedor</a></li>
+                    <li><a class="nav-item-link" href="project.html" data-i18n="navProj">Projetos</a></li>
+                    <li><a class="nav-item-link" onclick="goToSlide(1)" data-i18n="navCur">Currículo</a></li>
+                </ul>
+                <a href="index.html" class="btn-voltar" data-i18n="navBack">
+                    <i class="ri-home-smile-2-line"></i> Voltar ao Início
+                </a>
+                <a href="contact.html" class="btn-contato" data-i18n="navCont">Contato</a>
+            </div>
+            <div class="mobile-toggle"><i class="ri-menu-line"></i></div>
+        </div>
+    </nav>
+
+    <!-- Setas Fixas de Navegação -->
+    <div class="slider-controls">
+        <button id="arrow-left" class="nav-arrow left-arrow" style="opacity: 0; pointer-events: none;" onclick="navigateSlide(-1)">
+            <i class="ri-arrow-left-s-line"></i>
+            <span class="tooltip" id="tooltip-left"></span>
+        </button>
+        <button id="arrow-right" class="nav-arrow right-arrow" onclick="navigateSlide(1)">
+            <i class="ri-arrow-right-s-line"></i>
+            <span class="tooltip" id="tooltip-right">Habilidades e Soft-Skills</span>
+        </button>
+    </div>
+
+    <!-- Container Principal do Slider -->
+    <main class="slider-container">
+        <div class="slider-track" id="slider-track">
+            
+            <!-- TELA 1: Desenvolvedor -->
+            <section class="slide active" id="slide-0">
+                <div class="slide-content">
+                    <h1 class="slide-title" data-i18n="slide1Title">Desenvolvedor M.H.F</h1>
+                    <div class="bio-text">
+                        <p data-i18n="bio1">Sou um desenvolvedor apaixonado por tecnologia e focado em construir soluções digitais de alto impacto. Ao longo da minha jornada, tenho me aprofundado tanto no front-end quanto no back-end para garantir entregas completas e qualitativas.</p>
+                        <p data-i18n="bio2">Minha vivência técnica é somada ao meu interesse genuíno pela inovação. Busco constantemente resolver problemas de arquitetura, otimização e experiência do usuário usando as melhores ferramentas disponíveis.</p>
+                        <p data-i18n="bio3">Além de codificar, engajo-me na evolução de soft-skills e em trabalhos em equipe de alta performance. O objetivo é sempre criar, não só código funcional, mas código que escale e resolva as dores reais.</p>
+                    </div>
+
+                    <div class="mosaic-container">
+                        <!-- Imagens estilo placeholder -->
+                        <div class="mosaic-item"><img src="assets/img/foto_apresentação.png" alt="Minha Imagem"></div>
+                        <div class="mosaic-item"><img src="assets/img/mexendo_no_comp.png" alt="Trabalhando"></div>
+                        <div class="mosaic-item"><img src="assets/img/program.png" alt="Descontraído"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- TELA 2: Habilidades e Soft-Skills -->
+            <section class="slide" id="slide-1">
+                <div class="slide-content">
+                    <h2 class="section-title" data-i18n="habTitle">Habilidades</h2>
+                    
+                    <div class="skills-grid">
+                        <div class="skill-box"><i class="ri-cup-fill"></i><span>Java</span></div>
+                        <div class="skill-box"><i class="ri-terminal-box-fill"></i><span>Python</span></div>
+                        <div class="skill-box"><i class="ri-database-2-fill"></i><span>SQL</span></div>
+                        <div class="skill-box"><i class="ri-html5-fill"></i><span>HTML</span></div>
+                        <div class="skill-box"><i class="ri-css3-fill"></i><span>CSS</span></div>
+                        <div class="skill-box"><i class="ri-javascript-fill"></i><span>JS</span></div>
+                        <div class="skill-box"><i class="ri-router-line"></i><span data-i18n="skillRedes">Redes de Computadores</span></div>
+                        <div class="skill-box"><i class="ri-tools-fill"></i><span data-i18n="skillMontagem">Montagem de Computadores</span></div>
+                        <div class="skill-box"><i class="ri-file-word-2-fill"></i><span data-i18n="skillOffice">Pacote Office</span></div>
+                        <div class="skill-box"><i class="ri-robot-2-fill"></i><span data-i18n="skillIa">IA</span></div>
+                    </div>
+
+                    <h2 class="section-title" style="margin-top: 60px;" data-i18n="softSkillsTitle">Soft-Skills</h2>
+                    <ul class="soft-skills-list">
+                        <li><i class="ri-chat-3-line"></i><span data-i18n="soft1">Comunicação clara e objetiva</span></li>
+                        <li><i class="ri-book-open-line"></i><span data-i18n="soft2">Vontade de aprender e evoluir na carreira</span></li>
+                        <li><i class="ri-shuffle-line"></i><span data-i18n="soft3">Adaptabilidade a novas tecnologias</span></li>
+                        <li><i class="ri-brain-line"></i><span data-i18n="soft4">Pensamento lógico e analítico</span></li>
+                        <li><i class="ri-lightbulb-flash-line"></i><span data-i18n="soft5">Proatividade na resolução de problemas</span></li>
+                        <li><i class="ri-calendar-check-line"></i><span data-i18n="soft6">Comprometimento com os prazos</span></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- TELA 3: Histórico Acadêmico e Cursos -->
+            <section class="slide" id="slide-2">
+                <div class="slide-content">
+                    <h2 class="section-title" data-i18n="histTitle">Histórico e Cursos</h2>
+                    
+                    <div class="history-blocks">
+                        <div class="history-card" onclick="window.open('https://www.sp.senac.br/', '_blank')">
+                            <!-- Placeholder Logo do Senac e Facens -->
+                            <div class="history-img"><img src="assets/img/image_senac.png" alt="Senac"></div>
+                            <div class="history-text">
+                                <h3>Senac</h3>
+                                <p data-i18n="histText1">Ensino Técnico em Informática - Concluído</p>
+                            </div>
+                        </div>
+                        <div class="history-card" onclick="window.open('https://facens.br/', '_blank')">
+                            <div class="history-img"><img src="assets/img/image_facens.jpg" alt="Facens"></div>
+                            <div class="history-text">
+                                <h3>Facens</h3>
+                                <p data-i18n="histText2">Análise e Desenvolvimento de Sistemas - Cursando 3º Semestre</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title" data-i18n="cursosTitle">Cursos</h2>
+                    <ul class="cursos-list">
+                        <li><h4 data-i18n="curso1">Ass. de Suporte e Manutenção de Computadores</h4><p data-i18n="curso1Text">Conhecimentos em Manutenção preventiva e Montagem de Computadores</p></li>
+                        <li><h4 data-i18n="curso2">Ass. de Operação de Redes</h4><p data-i18n="curso2Text">Conhecimentos em Manutenção de Redes e Instalação de Sistemas</p></li>
+                        <li><h4 data-i18n="curso3">Ass. de Desenvolvimento de Aplicativos Computacionais</h4><p data-i18n="curso3Text">Conhecimentos em Programação e Desenvolvimento</p></li>
+                        <li><h4 data-i18n="curso4">Programação em Java Fundamental</h4><p data-i18n="curso4Text">Conhecimentos da Linguagem de Programação Java</p></li>
+                        <li><h4 data-i18n="curso5">Conceitos Básicos em Redes de Computadores</h4><p data-i18n="curso5Text">Conhecimentos em Protocolos, Topologias e Cabeamento de Redes</p></li>
+                        <li><h4 data-i18n="curso6">POO (Programação Orientada a Objetos)</h4><p data-i18n="curso6Text">Conhecimentos em Paradigmas da Orientação a Objetos</p></li>
+                        <li><h4 data-i18n="curso7">IA para Pequenas e Médias Empresas</h4><p data-i18n="curso7Text">Conhecimentos em IA's como auxiliadoras nos processos empresariais</p></li>
+                        <li><h4 data-i18n="curso8">Montagem e Manutenção de Computadores</h4><p data-i18n="curso8Text">Conhecimentos extras de Manutenção e Montagem de Computadores</p></li>
+                    </ul>
+
+                    <h2 class="section-title" style="margin-top: 60px;" data-i18n="idiomasTitle">Idiomas</h2>
+                    <div class="idiomas-flex">
+                        <div class="idioma-item">
+                            <div class="flag">🇧🇷</div> <!-- Usei Emojis como bandeiras vetoriais pra não sobrecarregar com imagens -->
+                            <div class="idioma-info">
+                                <h4 data-i18n="idiomaPt">Português</h4>
+                                <p data-i18n="nivelNativo">Nativo</p>
+                            </div>
+                        </div>
+                        <div class="idioma-item">
+                            <div class="flag">🇺🇸</div>
+                            <div class="idioma-info">
+                                <h4 data-i18n="idiomaEn">Inglês</h4>
+                                <p data-i18n="nivelInter1">Intermediário I</p>
+                            </div>
+                        </div>
+                        <div class="idioma-item">
+                            <div class="flag">🇪🇸</div>
+                            <div class="idioma-info">
+                                <h4 data-i18n="idiomaEs">Espanhol</h4>
+                                <p data-i18n="nivelInter2">Intermediário II</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="footer-top">
+            <ul class="footer-links">
+                <li><a onclick="goToSlide(0)" style="cursor:pointer;" data-i18n="footerDev">Desenvolvedor</a></li>
+                <li><a href="project.html" data-i18n="footerProj">Projetos</a></li>
+                <li><a onclick="goToSlide(1)" style="cursor:pointer;" data-i18n="footerCur">Currículo</a></li>
+                <li><a href="contact.html" data-i18n="footerCont">Contato</a></li>
+            </ul>
+            <div class="footer-socials">
+                <a href="#"><i class="ri-instagram-line"></i></a>
+                <a href="#"><i class="ri-linkedin-fill"></i></a>
+                <a href="#"><i class="ri-whatsapp-line"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-middle">
+            <div class="footer-brand">
+                <h2 class="footer-logo">M.H.F</h2>
+                <p class="footer-phrase" data-i18n="footerMsg">Desenvolvedor Full-Stack em formação, transformando lógica em soluções digitais modernas.</p>>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="contato-info">
+                <i class="ri-smartphone-line"></i>
+                <span>(15) 99141-0440</span> <!-- Peguei o numero do seu outro arquivo css/html -->
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts do Slider e Navbar -->
+    <script>
+        let currentSlide = 0;
+        const totalSlides = 3;
+        let currentLang = 'pt';
+
+        const leftArrow = document.getElementById('arrow-left');
+        const rightArrow = document.getElementById('arrow-right');
+        const tooltipLeft = document.getElementById('tooltip-left');
+        const tooltipRight = document.getElementById('tooltip-right');
+        const navLinks = document.querySelectorAll('.nav-item-link');
+
+        function updateSliderTrack() {
+            const track = document.getElementById('slider-track');
+            track.style.transform = `translateX(-${currentSlide * 33.3333}%)`;
+            
+            // Atualizar classes 'active' das seções
+            document.querySelectorAll('.slide').forEach((slide, index) => {
+                if(index === currentSlide) {
+                    slide.classList.add('active');
+                } else {
+                    slide.classList.remove('active');
+                }
+            });
+
+            // Ajustar altura da linha do slider
+            const activeSlideElement = document.getElementById(`slide-${currentSlide}`);
+            if(activeSlideElement) {
+                setTimeout(() => {
+                    const slideHeight = activeSlideElement.offsetHeight;
+                    track.style.height = `${slideHeight}px`;
+                }, 50);
+            }
+        }
+
+        function updateUI() {
+            // Interação das setas laterais e balões (tooltips)
+            if (currentSlide === 0) {
+                leftArrow.style.opacity = '0';
+                leftArrow.style.pointerEvents = 'none';
+                rightArrow.style.opacity = '1';
+                rightArrow.style.pointerEvents = 'auto';
+                
+                tooltipRight.innerText = translations[currentLang] ? translations[currentLang].tooltipHab : "Habilidades e Soft-Skills";
+            } else if (currentSlide === 1) {
+                leftArrow.style.opacity = '1';
+                leftArrow.style.pointerEvents = 'auto';
+                rightArrow.style.opacity = '1';
+                rightArrow.style.pointerEvents = 'auto';
+
+                tooltipLeft.innerText = translations[currentLang] ? translations[currentLang].tooltipDev : "Desenvolvedor";
+                tooltipRight.innerText = translations[currentLang] ? translations[currentLang].tooltipHist : "Histórico Acadêmico e Cursos";
+            } else if (currentSlide === 2) {
+                leftArrow.style.opacity = '1';
+                leftArrow.style.pointerEvents = 'auto';
+                rightArrow.style.opacity = '0';
+                rightArrow.style.pointerEvents = 'none';
+
+                tooltipLeft.innerText = translations[currentLang] ? translations[currentLang].tooltipHab : "Habilidades e Soft-Skills";
+            }
+
+            // Atualizar cor de fundo / status ativo no menu de navegação de topo
+            navLinks.forEach(l => l.classList.remove('active'));
+            if(currentSlide === 0) navLinks[0].classList.add('active'); 
+            if(currentSlide === 1 || currentSlide === 2) navLinks[2].classList.add('active'); 
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            if(currentSlide < 0) currentSlide = 0;
+            if(currentSlide >= totalSlides) currentSlide = totalSlides - 1;
+            
+            updateSliderTrack();
+            updateUI();
+            
+            // Leva a página ao topo para melhor visualização do conteúdo
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function navigateSlide(direction) {
+            goToSlide(currentSlide + direction);
+        }
+
+        // Chamada Inicial
+        window.addEventListener('load', () => {
+            goToSlide(0);
+        });
+
+        // Recalcular no redimensionamento
+        window.addEventListener('resize', () => {
+            updateSliderTrack();
+        });
+
+        // Navbar Efeito de Scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar');
+            if(window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Responsive Hamburger Mobile Toggle
+        const toggleBtn = document.querySelector('.mobile-toggle');
+        const navLinksContainer = document.querySelector('.nav-links');
+        toggleBtn.addEventListener('click', () => {
+            navLinksContainer.classList.toggle('active');
+        });
+        
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navLinksContainer.classList.remove('active');
+            });
+        });
+
+        // Language Translation logic
+        const translations = {
+            pt: {
+                navDev: "Desenvolvedor",
+                navProj: "Projetos",
+                navCur: "Currículo",
+                navBack: "<i class=\"ri-home-smile-2-line\"></i> Voltar ao Início",
+                navCont: "Contato",
+                slide1Title: "Desenvolvedor M.H.F",
+                bio1: "Sou um desenvolvedor apaixonado por tecnologia e focado em construir soluções digitais de alto impacto. Ao longo da minha jornada, tenho me aprofundado tanto no front-end quanto no back-end para garantir entregas completas e qualitativas.",
+                bio2: "Minha vivência técnica é somada ao meu interesse genuíno pela inovação. Busco constantemente resolver problemas de arquitetura, otimização e experiência do usuário usando as melhores ferramentas disponíveis.",
+                bio3: "Além de codificar, engajo-me na evolução de soft-skills e em trabalhos em equipe de alta performance. O objetivo é sempre criar, não só código funcional, mas código que escale e resolva as dores reais.",
+                habTitle: "Habilidades",
+                skillRedes: "Redes de Computadores",
+                skillMontagem: "Montagem de Computadores",
+                skillOffice: "Pacote Office",
+                skillIa: "IA",
+                softSkillsTitle: "Soft-Skills",
+                soft1: "Comunicação clara e objetiva",
+                soft2: "Vontade de aprender e evoluir na carreira",
+                soft3: "Adaptabilidade a novas tecnologias",
+                soft4: "Pensamento lógico e analítico",
+                soft5: "Proatividade na resolução de problemas",
+                soft6: "Comprometimento com os prazos",
+                histTitle: "Histórico e Cursos",
+                histText1: "Ensino Técnico em Informática - Concluído",
+                histText2: "Análise e Desenvolvimento de Sistemas - Cursando 3º Semestre",
+                cursosTitle: "Cursos",
+                curso1: "Ass. de Suporte e Manutenção de Computadores",
+                curso1Text: "Conhecimentos em Manutenção preventiva e Montagem de Computadores",
+                curso2: "Ass. de Operação de Redes",
+                curso2Text: "Conhecimentos em Manutenção de Redes e Instalação de Sistemas",
+                curso3: "Ass. de Desenvolvimento de Aplicativos Computacionais",
+                curso3Text: "Conhecimentos em Programação e Desenvolvimento",
+                curso4: "Programação em Java Fundamental",
+                curso4Text: "Conhecimentos da Linguagem de Programação Java",
+                curso5: "Conceitos Básicos em Redes de Computadores",
+                curso5Text: "Conhecimentos em Protocolos, Topologias e Cabeamento de Redes",
+                curso6: "POO (Programação Orientada a Objetos)",
+                curso6Text: "Conhecimentos em Paradigmas da Orientação a Objetos",
+                curso7: "IA para Pequenas e Médias Empresas",
+                curso7Text: "Conhecimentos em IA's como auxiliadoras nos processos empresariais",
+                curso8: "Montagem e Manutenção de Computadores",
+                curso8Text: "Conhecimentos extras de Manutenção e Montagem de Computadores",
+                idiomasTitle: "Idiomas",
+                idiomaPt: "Português",
+                nivelNativo: "Nativo",
+                idiomaEn: "Inglês",
+                nivelInter1: "Intermediário I",
+                idiomaEs: "Espanhol",
+                nivelInter2: "Intermediário II",
+                footerDev: "Desenvolvedor",
+                footerProj: "Projetos",
+                footerCur: "Currículo",
+                footerCont: "Contato",
+                footerMsg: "Desenvolvedor Full-Stack em formação, transformando lógica em soluções digitais modernas.",
+                tooltipHab: "Habilidades e Soft-Skills",
+                tooltipDev: "Desenvolvedor",
+                tooltipHist: "Histórico Acadêmico e Cursos"
+            },
+            en: {
+                navDev: "Developer",
+                navProj: "Projects",
+                navCur: "Resume",
+                navBack: "<i class=\"ri-home-smile-2-line\"></i> Back to Home",
+                navCont: "Contact",
+                slide1Title: "Developer M.H.F",
+                bio1: "I am a developer passionate about technology and focused on building high-impact digital solutions. Throughout my journey, I have deepened my knowledge in both backend and frontend to ensure complete and qualitative deliveries.",
+                bio2: "My technical experience is coupled with my genuine interest in innovation. I constantly seek to solve architecture, optimization, and user experience problems using the best available tools.",
+                bio3: "Besides coding, I engage in the evolution of soft-skills and high-performance teamwork. The goal is always to create, not only functional code, but code that scales and solves real pain points.",
+                habTitle: "Skills",
+                skillRedes: "Computer Networks",
+                skillMontagem: "Computer Assembly",
+                skillOffice: "Microsoft 365",
+                skillIa: "AI",
+                softSkillsTitle: "Soft-Skills",
+                soft1: "Clear and objective communication",
+                soft2: "Willingness to learn and grow in the career",
+                soft3: "Adaptability to new technologies",
+                soft4: "Logical and analytical thinking",
+                soft5: "Proactivity in problem solving",
+                soft6: "Commitment to deadlines",
+                histTitle: "History and Courses",
+                histText1: "Technical Education in Computer Science - Completed",
+                histText2: "Analysis and Development of Systems - 3rd Semester",
+                cursosTitle: "Courses",
+                curso1: "Computer Support and Maintenance Asst.",
+                curso1Text: "Knowledge in preventive maintenance and computer assembly",
+                curso2: "Network Operations Asst.",
+                curso2Text: "Knowledge in network maintenance and system installation",
+                curso3: "Computational Application Development Asst.",
+                curso3Text: "Knowledge in programming and development",
+                curso4: "Fundamental Java Programming",
+                curso4Text: "Knowledge of the Java programming language",
+                curso5: "Basic Concepts in Computer Networks",
+                curso5Text: "Knowledge of protocols, topologies and network cabling",
+                curso6: "OOP (Object-Oriented Programming)",
+                curso6Text: "Knowledge of object-oriented programming paradigms",
+                curso7: "AI for Small and Medium Enterprises",
+                curso7Text: "Knowledge of AI's as auxiliaries in business processes",
+                curso8: "Computer Assembly and Maintenance",
+                curso8Text: "Additional knowledge of Computer Maintenance and Assembly",
+                idiomasTitle: "Languages",
+                idiomaPt: "Portuguese",
+                nivelNativo: "Native",
+                idiomaEn: "English",
+                nivelInter1: "Intermediate I",
+                idiomaEs: "Spanish",
+                nivelInter2: "Intermediate II",
+                footerDev: "Developer",
+                footerProj: "Projects",
+                footerCur: "Resume",
+                footerCont: "Contact",
+                footerMsg: "Full-Stack Developer in training, transforming logic into modern digital solutions.",
+                tooltipHab: "Skills and Soft-Skills",
+                tooltipDev: "Developer",
+                tooltipHist: "Academic History and Courses"
+            },
+            es: {
+                navDev: "Desarrollador",
+                navProj: "Proyectos",
+                navCur: "Currículum",
+                navBack: "<i class=\"ri-home-smile-2-line\"></i> Volver al Inicio",
+                navCont: "Contacto",
+                slide1Title: "Desarrollador M.H.F",
+                bio1: "Soy un desarrollador apasionado por la tecnología y enfocado en construir soluciones digitales de alto impacto. A lo largo de mi trayectoria, he profundizado tanto en backend como en frontend para asegurar entregas completas y cualitativas.",
+                bio2: "Mi experiencia técnica se suma a mi interés genuino por la innovación. Busco constantemente resolver problemas de arquitectura, optimización y experiencia de usuario utilizando las mejores herramientas disponibles.",
+                bio3: "Además de programar, me involucro en la evolución de las soft-skills y en el trabajo en equipo de alto rendimiento. El objetivo es siempre crear no solo código funcional, sino código que escale y resuelva problemas reales.",
+                habTitle: "Habilidades",
+                skillRedes: "Redes de Computadoras",
+                skillMontagem: "Montaje de Computadoras",
+                skillOffice: "Paquete Office",
+                skillIa: "IA",
+                softSkillsTitle: "Soft-Skills",
+                soft1: "Comunicación clara y objetiva",
+                soft2: "Voluntad de aprender y evolucionar en la carrera",
+                soft3: "Adaptabilidad a nuevas tecnologías",
+                soft4: "Pensamiento lógico y analítico",
+                soft5: "Proactividad en la resolución de problemas",
+                soft6: "Compromiso con los plazos",
+                histTitle: "Historial y Cursos",
+                histText1: "Educación Técnica en Informática - Completado",
+                histText2: "Análisis y Desarrollo de Sistemas - 3º Semestre",
+                cursosTitle: "Cursos",
+                curso1: "Asist. de Soporte y Mantenimiento de Computadoras",
+                curso1Text: "Conocimientos en Mantenimiento preventivo y Montaje de Computadores",
+                curso2: "Asist. de Operación de Redes",
+                curso2Text: "Conocimientos en Mantenimiento de Redes y Instalación de Sistemas",
+                curso3: "Asist. de Desarrollo de Aplicaciones Computacionales",
+                curso3Text: "Conocimientos en Programación y Desarrollo",
+                curso4: "Programación en Java Fundamental",
+                curso4Text: "Conocimientos de la Lengua de Programación Java",
+                curso5: "Conceptos Básicos en Redes de Computadoras",
+                curso5Text: "Conocimientos en Protocolos, Topologías y Cableado de Redes",
+                curso6: "POO (Programación Orientada a Objetos)",
+                curso6Text: "Conocimientos en Paradigmas de la Orientación a Objetos",
+                curso7: "IA para Pequeñas y Medianas Empresas",
+                curso7Text: "Conocimientos en IA's como auxiliadoras en procesos empresariales",
+                curso8: "Montaje y Mantenimiento de Computadoras",
+                curso8Text: "Conocimientos extras de Mantenimiento y Montaje de Computadores",
+                idiomasTitle: "Idiomas",
+                idiomaPt: "Portugués",
+                nivelNativo: "Nativo",
+                idiomaEn: "Inglés",
+                nivelInter1: "Intermedio I",
+                idiomaEs: "Español",
+                nivelInter2: "Intermedio II",
+                footerDev: "Desarrollador",
+                footerProj: "Proyectos",
+                footerCur: "Currículum",
+                footerCont: "Contacto",
+                footerMsg: "Desarrollador Full-Stack en formación, transformando lógica en soluciones digitales modernas.",
+                tooltipHab: "Habilidades y Soft-Skills",
+                tooltipDev: "Desarrollador",
+                tooltipHist: "Historial Académico y Cursos"
+            }
+        };
+
+        function setLanguage(lang) {
+            currentLang = lang;
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+            document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+            updateUI();
+        }
+    </script>
+</body>
+</html>

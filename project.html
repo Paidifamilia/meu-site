@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Projetos do desenvolvedor M.H.F.">
+    <title>M.H.F | Projetos</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Navegação Superior -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-wrapper" style="display: flex; align-items: center; gap: 10px;">
+                <a href="/page1/index.html" class="logo">M.H.F</a>
+                <div class="flags-column" style="display: flex; flex-direction: column; gap: 3px;">
+                    <img src="https://flagcdn.com/w20/br.png" alt="PT-BR" data-lang="pt" style="cursor: pointer; width: 16px; height: 11px; border-radius: 2px;" onclick="setLanguage('pt')">
+                    <img src="https://flagcdn.com/w20/us.png" alt="EN" data-lang="en" style="cursor: pointer; width: 16px; height: 11px; border-radius: 2px;" onclick="setLanguage('en')">
+                    <img src="https://flagcdn.com/w20/es.png" alt="ES" data-lang="es" style="cursor: pointer; width: 16px; height: 11px; border-radius: 2px;" onclick="setLanguage('es')">
+                </div>
+            </div>
+            <div class="nav-links">
+                <ul class="nav-menu">
+                    <li><a href="dev.html" data-i18n="navDev">Desenvolvedor</a></li>
+                    <li><a href="project.html" class="active" data-i18n="navProj">Projetos</a></li>
+                </ul>
+                <a href="index.html" class="btn-voltar" data-i18n="navBack">
+                    <i class="ri-home-smile-2-line"></i> Voltar ao Início
+                </a>
+                <a href="contact.html" class="btn-contato" data-i18n="navCont">Contato</a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <div class="mobile-toggle">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo Principal: Projetos -->
+    <section class="projects-hero fade-in-section">
+        <div class="projects-container">
+            <h1 class="projects-title" data-i18n="projTitle">Projetos</h1>
+            
+            <div class="projects-grid">
+                
+                <!-- Card Projeto 1 -->
+                <div class="project-card">
+                    <h3 class="project-name" data-i18n="proj1name">Organizador Financeiro - Safe Finance</h3>
+                    <div class="project-images">
+                        <img src="assets/img/print_sf.png" alt="Imagem Projeto 2a" class="proj-img">
+                        <img src="assets/img/foto_banca.jpeg" alt="Imagem Projeto 2b" class="proj-img">
+                    </div>
+                    <div class="project-info-container">
+                        <div class="project-info-inner">
+                            <h4 class="info-title" data-i18n="descTitle">Descrição do Projeto</h4>
+                            <p class="info-text" data-i18n="descText">O Safe Finance é um sistema desenvolvido inicialmente como uma inspiração do app Organizze, mas ele seria focado totalmente na parte econômica e financeira do usuário, com foco em investimentos e controle de gastos.</p>
+                            
+                            <h4 class="info-title" data-i18n="aboutTitle">Sobre o Projeto</h4>
+                            <p class="info-text" data-i18n="aboutText">O Projeto desenvolvido do 1° ao 2° semestre do curso de Análise e Desenvolvimento de Sistemas, visando na parte financeira das pessoas, nosso grupo focou mais na população brasileira, onde as estatísticas apontavam que aproximadamente <strong>60% dos brasileiros
+                                não tinham controle sobre os seus gastos e tampouco tinham conhecimento sobre investimentos.</strong> Então entramos com a ideia de criar um sistema que pudesse ajudar as pessoas a terem controle sobre os seus gastos e também a terem pequenos conhecimentos sobre investimentos.
+                                Durante o 2° semestre, tivemos a ideia de indicar professores e mentores de Educação Financeira para um aconselhamento mais próximo com os usuários do sistema. O diferencial do Safe Finance é Inteligência Artificial integrada na plataforma para auxiliar os usuários em suas decisões financeiras, além de possuir uma interface amigável para o todos os públicos.<br>
+                                O Projeto foi desenvolvido em equipe de 7 integrantes, cada um exercendo um papel fundamental para o desenvolvimento do sistema, desde a parte de planejamento até a parte de implementação e apresentação.
+                                Juntamente com o Desenvolvedor utilizamos as seguintes ferramentas: Cursor(Ferramenta de Codificação), utilizamos TS(TypeScript) como linguagem de programação, Figma para Design e Trello para Atualização e Organização de Tarefas.
+                            </p>
+                            
+                            <h4 class="info-title" data-i18n="yearTitle">Ano do Projeto</h4>
+                            <p class="info-text">2025</p>
+                            
+                            <h4 class="info-title" data-i18n="roleTitle">Função no Projeto</h4>
+                            <p class="info-text" data-i18n="aboutFunc">Engenheiro de Software & Engenheiro de Testes</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card Projeto 2 (Com múltiplas imagens) -->   
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="footer-top">
+            <ul class="footer-links">
+                <li><a href="dev.html" data-i18n="footerDev">Desenvolvedor</a></li>
+                <li><a href="project.html" data-i18n="footerProj">Projetos</a></li>
+                <li><a href="dev.html" data-i18n="footerCur">Currículo</a></li>
+                <li><a href="contact.html" data-i18n="footerCont">Contato</a></li>
+            </ul>
+            <div class="footer-socials">
+                <a href="https://instagram.com" target="_blank"><i class="ri-instagram-line"></i></a>
+                <a href="https://linkedin.com" target="_blank"><i class="ri-linkedin-fill"></i></a>
+                <a href="https://wa.me/5515991410440" target="_blank"><i class="ri-whatsapp-line"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-middle">
+            <div class="footer-brand">
+                <h2 class="footer-logo">M.H.F</h2>
+                <p class="footer-phrase" data-i18n="footerMsg">Desenvolvedor Full-Stack em formação, transformando lógica em soluções digitais modernas.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="contato-info">
+                <i class="ri-smartphone-line"></i>
+                <span>(+55) 15 99141-0440</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar');
+            if(window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const toggleBtn = document.querySelector('.mobile-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        toggleBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Entrance animation
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelector('.projects-hero').classList.add('visible');
+        });
+
+        // Language Translation logic
+        const translations = {
+            pt: {
+                navDev: "Desenvolvedor",
+                navProj: "Projetos",
+                navCur: "Currículo",
+                navBack: "<i class=\"ri-home-smile-2-line\"></i> Voltar ao Início",
+                navCont: "Contato",
+                projTitle: "Projetos",
+                proj1name: "Organizador Financeiro - Safe Finance",
+                descTitle: "Descrição do Projeto",
+                descText: "O Safe Finance é um sistema desenvolvido inicialmente como uma inspiração do app Organizze, mas ele seria focado totalmente na parte econômica e financeira do usuário, com foco em investimentos e controle de gastos.",
+                aboutTitle: "Sobre o Projeto",
+                aboutText: "O Projeto desenvolvido do 1° ao 2° semestre do curso de Análise e Desenvolvimento de Sistemas, visando na parte financeira das pessoas, nosso grupo focou mais na população brasileira, onde as estatísticas apontavam que aproximadamente <strong>60% dos brasileiros não tinham controle sobre os seus gastos e tampouco tinham conhecimento sobre investimentos.</strong> Então entramos com a ideia de criar um sistema que pudesse ajudar as pessoas a terem controle sobre os seus gastos e também a terem pequenos conhecimentos sobre investimentos. Durante o 2° semestre, tivemos a ideia de indicar professores e mentores de Educação Financeira para um aconselhamento mais próximo com os usuários do sistema. O diferencial do Safe Finance é Inteligência Artificial integrada na plataforma para auxiliar os usuários em suas decisões financeiras, além de possuir uma interface amigável para o todos os públicos.<br>O Projeto foi desenvolvido em equipe de 7 integrantes, cada um exercendo um papel fundamental para o desenvolvimento do sistema, desde a parte de planejamento até a parte de implementação e apresentação. Juntamente com o Desenvolvedor utilizamos as seguintes ferramentas: Cursor(Ferramenta de Codificação), utilizamos TS(TypeScript) como linguagem de programação, Figma para Design e Trello para Atualização e Organização de Tarefas.",
+                yearTitle: "Ano do Projeto",
+                roleTitle: "Função no Projeto",
+                footerMsg: "Desenvolvedor Full-Stack em formação, transformando lógica em soluções digitais modernas.",
+                footerDev: "Desenvolvedor",
+                footerProj: "Projetos",
+                footerCur: "Currículo",
+                footerCont: "Contato"
+            },
+            en: {
+                navDev: "Developer",
+                navProj: "Projects",
+                navCur: "Resume",
+                navBack: "<i class=\"ri-home-smile-2-line\"></i> Back to Home",
+                navCont: "Contact",
+                projTitle: "Projects",
+                proj1name: "Financial Organizer - Safe Finance",
+                descTitle: "Project Description",
+                descText: "The Safe Finance is a system developed initially as an inspiration of the Organizze app, but it would be focused entirely on the economic and financial part of the user, with a focus on investments and expense control.",
+                aboutTitle: "About the Project",
+                aboutText: "The project developed during the first and second semesters of the Systems Analysis and Development course, focused on people's financial well-being. Our group concentrated on the Brazilian population, where statistics indicated that approximately 60% of Brazilians lacked control over their spending and had little knowledge about investments. Therefore, we came up with the idea of ​​creating a system that could help people control their spending and gain some basic knowledge about investments. During the second semester, we considered bringing in professors and mentors in Financial Education to provide closer guidance to the system's users. The key differentiator of Safe Finance is its integrated Artificial Intelligence to assist users in their financial decisions, in addition to having a user-friendly interface for all audiences. The project was developed by a team of 7 members, each playing a fundamental role in the system's development, from planning to implementation and presentation. Together with the Developer, we used the following tools: Cursor (Coding Tool), we used TS (TypeScript) as the programming language, Figma for Design, and Trello for Updating and Organizing Tasks.", 
+                aboutFunc: "Software Engineer & Test Engineer",
+                yearTitle: "Project Year",
+                roleTitle: "Role in Project",
+                footerMsg: "Full-Stack Developer in training, transforming logic into modern digital solutions.",
+                footerDev: "Developer",
+                footerProj: "Projects",
+                footerCur: "Resume",
+                footerCont: "Contact"
+            },
+            es: {
+                navDev: "Desarrollador",
+                navProj: "Proyectos",
+                navCur: "Currículum",
+                navBack: "<i class=\"ri-home-smile-2-line\"></i> Volver al Inicio",
+                navCont: "Contacto",
+                projTitle: "Proyectos",
+                proj1name: "Organizador Financiero - Safe Finance",
+                descTitle: "Descripción del Proyecto",
+                descText: "El Safe Finance es un sistema desarrollado inicialmente como una inspiración del app Organizze, pero se centraría totalmente en la parte económica y financiera del usuario, con enfoque en inversiones y control de gastos.",
+                aboutTitle: "Sobre el Proyecto",
+                aboutText: "El proyecto desarrollado durante el primer y segundo semestre del curso de Análisis y Desarrollo de Sistemas, se centró en el bienestar financiero de las personas. Nuestro grupo se enfocó en la población brasileña, donde las estadísticas indicaban que aproximadamente el 60% de los brasileños no tenían control sobre sus gastos y tenían poco conocimiento sobre inversiones. Por lo tanto, se nos ocurrió la idea de crear un sistema que pudiera ayudar a las personas a controlar sus gastos y adquirir algunos conocimientos básicos sobre inversiones. Durante el segundo semestre, consideramos incorporar profesores y mentores de Educación Financiera para brindar una orientación más cercana a los usuarios del sistema. El diferenciador clave de Safe Finance es su Inteligencia Artificial integrada para ayudar a los usuarios en sus decisiones financieras, además de contar con una interfaz amigable para todos los públicos. El proyecto fue desarrollado por un equipo de 7 miembros, cada uno desempeñando un papel fundamental en el desarrollo del sistema, desde la planificación hasta la implementación y presentación. Junto con el Desarrollador, utilizamos las siguientes herramientas: Cursor (Herramienta de Codificación), utilizamos TS (TypeScript) como lenguaje de programación, Figma para Diseño y Trello para Actualización y Organización de Tareas.",
+                aboutFunc: "Ingeniero de Software & Ingeniero de Testes",
+                yearTitle: "Año del Proyecto",
+                roleTitle: "Rol en el Proyecto",
+                footerMsg: "Desarrollador Full-Stack en formación, transformando lógica en soluciones digitales modernas.",
+                footerDev: "Desarrollador",
+                footerProj: "Proyectos",
+                footerCur: "Currículum",
+                footerCont: "Contacto"
+            }
+        };
+
+        function setLanguage(lang) {
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+            document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+        }
+    </script>
+</body>
+</html>

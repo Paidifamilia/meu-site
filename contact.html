@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Página de contato do desenvolvedor M.H.F.">
+    <title>M.H.F | Contato</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <!-- Navegação Superior -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-wrapper" style="display: flex; align-items: center; gap: 10px;">
+                <a href="/page1/index.html" class="logo">M.H.F</a>
+                <div class="flags-column" style="display: flex; flex-direction: column; gap: 3px;">
+                    <img src="https://flagcdn.com/w20/br.png" alt="PT-BR" data-lang="pt" style="cursor: pointer; width: 16px; height: 11px; border-radius: 2px;" onclick="setLanguage('pt')">
+                    <img src="https://flagcdn.com/w20/us.png" alt="EN" data-lang="en" style="cursor: pointer; width: 16px; height: 11px; border-radius: 2px;" onclick="setLanguage('en')">
+                    <img src="https://flagcdn.com/w20/es.png" alt="ES" data-lang="es" style="cursor: pointer; width: 16px; height: 11px; border-radius: 2px;" onclick="setLanguage('es')">
+                </div>
+            </div>
+            <div class="nav-links">
+                <ul class="nav-menu">
+                    <li><a href="dev.html" data-i18n="navDev">Desenvolvedor</a></li>
+                    <li><a href="project.html" data-i18n="navProj">Projetos</a></li>
+                </ul>
+                <a href="index.html" class="btn-voltar" data-i18n="navBack">
+                    <i class="ri-home-smile-2-line"></i> Voltar ao Início
+                </a>
+                <a href="#contato" class="btn-contato" data-i18n="navCont">Contato</a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <div class="mobile-toggle">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Conteúdo Principal Contato -->
+    <section class="contact-hero fade-in-section">
+        <div class="contact-container">
+            <h1 class="contact-title" data-i18n="contatoTitle">Contato</h1>
+            <div class="contact-blocks">
+                <a href="https://instagram.com" target="_blank" class="contact-box ig-box">
+                    <i class="ri-instagram-line"></i>
+                </a>
+                <a href="https://wa.me/5515991410440" target="_blank" class="contact-box wp-box">
+                    <i class="ri-whatsapp-line"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" class="contact-box in-box">
+                    <i class="ri-linkedin-fill"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer id="contato" class="footer">
+        <div class="footer-top">
+            <ul class="footer-links">
+                <li><a href="dev.html" data-i18n="footerDev">Desenvolvedor</a></li>
+                <li><a href="project.html" data-i18n="footerProj">Projetos</a></li>
+                <li><a href="dev.html" data-i18n="footerCur">Currículo</a></li>
+                <li><a href="#" data-i18n="footerCont">Contato</a></li>
+            </ul>
+            <div class="footer-socials">
+                <a href="#" target="_blank"><i class="ri-instagram-line"></i></a>
+                <a href="https://linkedin.com" target="_blank"><i class="ri-linkedin-fill"></i></a>
+                <a href="https://wa.me/5515991410440" target="_blank"><i class="ri-whatsapp-line"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-middle">
+            <div class="footer-brand">
+                <h2 class="footer-logo">M.H.F</h2>
+                <p class="footer-phrase" data-i18n="footerMsg">Desenvolvedor Full-Stack em formação, transformando lógica em soluções digitais modernas.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="contato-info">
+                <i class="ri-smartphone-line"></i>
+                <span>(+55) 15 99141-0440</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.navbar');
+            if(window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const toggleBtn = document.querySelector('.mobile-toggle');
+        const navLinks = document.querySelector('.nav-links');
+        toggleBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+
+        // Entrance animation
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelector('.contact-hero').classList.add('visible');
+        });
+
+        // Language Translation logic
+        const translations = {
+            pt: {
+                navDev: "Desenvolvedor",
+                navProj: "Projetos",
+                navCur: "Currículo",
+                navBack: "<i class=\"ri-home-smile-2-line\"></i> Voltar ao Início",
+                navCont: "Contato",
+                contatoTitle: "Contato",
+                footerMsg: "Desenvolvedor Full-Stack em formação, transformando lógica em soluções digitais modernas.",
+                footerDev: "Desenvolvedor",
+                footerProj: "Projetos",
+                footerCur: "Currículo",
+                footerCont: "Contato"
+            },
+            en: {
+                navDev: "Developer",
+                navProj: "Projects",
+                navCur: "Resume",
+                navBack: "<i class=\"ri-home-smile-2-line\"></i> Back to Home",
+                navCont: "Contact",
+                contatoTitle: "Contact",
+                footerMsg: "Full-Stack Developer in training, transforming logic into modern digital solutions.",
+                footerDev: "Developer",
+                footerProj: "Projects",
+                footerCur: "Resume",
+                footerCont: "Contact"
+            },
+            es: {
+                navDev: "Desarrollador",
+                navProj: "Proyectos",
+                navCur: "Currículum",
+                navBack: "<i class=\"ri-home-smile-2-line\"></i> Volver al Inicio",
+                navCont: "Contacto",
+                contatoTitle: "Contacto",
+                footerMsg: "Desarrollador Full-Stack en formación, transformando lógica en soluciones digitales modernas.",
+                footerDev: "Desarrollador",
+                footerProj: "Proyectos",
+                footerCur: "Currículum",
+                footerCont: "Contacto"
+            }
+        };
+
+        function setLanguage(lang) {
+            const elements = document.querySelectorAll('[data-i18n]');
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang] && translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+            document.documentElement.lang = lang === 'pt' ? 'pt-BR' : lang;
+        }
+    </script>
+</body>
+</html>
